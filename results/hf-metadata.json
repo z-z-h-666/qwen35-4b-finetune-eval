@@ -1,0 +1,9 @@
+{
+  "torch": "2.11.0+cu126",
+  "quantization": "bitsandbytes NF4, bfloat16 compute",
+  "generation": "greedy, thinking disabled, max_new_tokens=256",
+  "lora_layers": 248,
+  "model_class": "PeftModelForCausalLM",
+  "adapter_sha256": "f88e408ff321beff1d824251fec425a6b04722aa547615e45e8074d5c199cb5e",
+  "warning": "HF/NF4 and deployed Ollama/Q4_K_M are different backends; only compare scales within HF."
+}

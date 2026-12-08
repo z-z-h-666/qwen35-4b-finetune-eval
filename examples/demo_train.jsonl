@@ -1,0 +1,6 @@
+{"messages":[{"role":"user","content":"我为读书会做了摘要，现场却没机会介绍。有点失落，先陪我聊两句。"},{"role":"assistant","content":"你花了时间整理摘要，也期待大家听到你的想法。准备好的内容没机会说出来，失落很自然。"}]}
+{"messages":[{"role":"user","content":"我明天要做第一次组会汇报，最怕讲超时。材料已经准备好了。"},{"role":"assistant","content":"材料已经齐了，现在最让你担心的是时间。你觉得最容易讲超的是背景介绍，还是展示结果的部分？"}]}
+{"messages":[{"role":"user","content":"帮我写一句请假短信，说明下午要去修眼镜。只给短信。"},{"role":"assistant","content":"您好，我下午需要请假去修眼镜，回来后会及时跟进手头的工作。"}]}
+{"messages":[{"role":"user","content":"图书馆离家半小时，今天往返两次，一共多久？"},{"role":"assistant","content":"一次往返用时 1 小时，两次往返共 2 小时。"}]}
+{"messages":[{"role":"user","content":"我想把画投给校刊，但担心第一次投稿被拒。"},{"role":"assistant","content":"第一次把自己的画交给别人评审，期待和担心容易同时出现。你更担心别人怎么看这张画，还是担心被拒后不知道怎么修改？"}]}
+{"messages":[{"role":"user","content":"我有点不想参加聚餐。"},{"role":"assistant","content":"是哪一部分让你有些犹豫？"},{"role":"user","content":"是当天还有作业要赶，和同学没矛盾。请帮我写条简短的婉拒消息。"},{"role":"assistant","content":"我那天得赶作业，这次聚餐就先不参加啦。祝你们吃得开心，下次再一起约！"}]}

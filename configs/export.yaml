@@ -1,0 +1,10 @@
+# Override adapter_name_or_path and export_dir to export another run.
+model_name_or_path: Qwen/Qwen3.5-4B
+adapter_name_or_path: artifacts/demo-adapter
+template: qwen3_5
+finetuning_type: lora
+infer_dtype: float16
+export_dir: artifacts/merged
+export_size: 4
+export_device: cpu
+export_legacy_format: false

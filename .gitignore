@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/runs/
+/artifacts/
+/work/
+/configs/data/*_local.jsonl
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.tar.gz

@@ -1,0 +1,62 @@
+# Historical mixed-data recipe with repository-relative input and output paths.
+model_name_or_path: Qwen/Qwen3.5-4B
+adapter_name_or_path: artifacts/previous-adapter
+create_new_adapter: false
+template: qwen3_5
+stage: sft
+do_train: true
+do_eval: true
+finetuning_type: lora
+lora_rank: 16
+lora_alpha: 32
+lora_target: all
+quantization_bit: 4
+quantization_method: bnb
+use_unsloth: true
+bf16: true
+tf32: true
+flash_attn: auto
+gradient_checkpointing: true
+
+dataset_dir: work/data
+dataset: smile_train,new_support_train
+eval_dataset: smile_val,new_support_val
+mix_strategy: concat
+val_size: 0.0
+cutoff_len: 2048
+train_on_prompt: false
+mask_history: false
+packing: false
+overwrite_cache: true
+preprocessing_num_workers: 4
+
+# 4090 starting point; if OOM, use batch=2 / accumulation=8.
+per_device_train_batch_size: 4
+gradient_accumulation_steps: 4
+per_device_eval_batch_size: 1
+eval_accumulation_steps: 1
+dataloader_num_workers: 2
+dataloader_pin_memory: true
+learning_rate: 3.0e-6
+num_train_epochs: 1.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+weight_decay: 0.01
+max_grad_norm: 1.0
+optim: adamw_torch_fused
+seed: 42
+
+eval_strategy: steps
+eval_steps: 500
+save_strategy: steps
+save_steps: 500
+save_total_limit: 3
+save_only_model: false
+load_best_model_at_end: true
+metric_for_best_model: eval_loss
+greater_is_better: false
+early_stopping_steps: 3
+output_dir: artifacts/final-adapter
+logging_steps: 10
+plot_loss: true
+report_to: none
